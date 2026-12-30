@@ -46,7 +46,7 @@ export function TechSection() {
             </div>
             <div className="flex flex-wrap gap-4 text-sm font-semibold">
               <a href={sel.docs} target="_blank" rel="noreferrer" className="text-brand hover:underline">Official docs ↗</a>
-              <a href={sel.video} target="_blank" rel="noreferrer" className="text-accent hover:underline">Watch tutorials ↗</a>
+              { sel.video && <a href={sel.video} target="_blank" rel="noreferrer" className="text-accent hover:underline">Watch tutorials ↗</a>}
             </div>
           </div>
         )}

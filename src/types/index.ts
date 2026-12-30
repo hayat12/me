@@ -31,6 +31,6 @@ export type Technology = {
   why: string;
   install: string[];
   docs: string;
-  video: string;
+  video: string | null;
   usedAt: string[];
 };

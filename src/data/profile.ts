@@ -26,10 +26,32 @@ export const profile = {
     years: "2013 – 2017",
   },
   courses: [
-    "SOLID principles",
-    "UI design patterns",
-    "AWS",
-    "Flutter complete course",
+    {
+      source: "Youtube",
+      name: "Microfrontend",
+      attemptAt: "",
+      completedAt: "",
+    },
+    { source: "Youtube", name: "Microservice", attemptAt: "", completedAt: "" },
+    {
+      source: "Coursera",
+      name: "SOLID principles",
+      attemptAt: "",
+      completedAt: "",
+    },
+    {
+      source: "Udemy",
+      name: "UI design patterns",
+      attemptAt: "",
+      completedAt: "",
+    },
+    { source: "Udemy", name: "AWS", attemptAt: "", completedAt: "" },
+    {
+      source: "Udemy",
+      name: "Flutter complete course",
+      attemptAt: "",
+      completedAt: "",
+    },
   ],
   stats: [
     { value: "8", label: "Years experience" },
