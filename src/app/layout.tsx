@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" });
 
 export const metadata: Metadata = {
-  title: { default: "Hayatullah Rahnamoon — Full-Stack Developer", template: "%s · Hayatullah Rahnamoon" },
+  title: { default: "Hayatullah Rahnamoon - Full-Stack Developer", template: "%s · Hayatullah Rahnamoon" },
   description: "Full-stack developer in Berlin building scalable web and mobile products with Next.js, Angular, React, Flutter and Claude MCP.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
 };

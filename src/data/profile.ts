@@ -8,7 +8,7 @@ export const profile = {
   availability: "Open to new opportunities",
   years: 8,
   tagline:
-    "I build fast, scalable web and mobile products — Next.js, Angular, React and Flutter — and wire in AI workflows with Claude and MCP.",
+    "I build fast, scalable web and mobile products - Next.js, Angular, React and Flutter - and wire in AI workflows with Claude and MCP.",
   summary:
     "Frontend developer for mobile & web with 8 years of experience building scalable, high-performance applications. Specialised in Angular, React and Next.js with deep experience in Nx monorepos, API integration and testing.",
   socials: [

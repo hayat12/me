@@ -37,7 +37,7 @@ export const experience: Experience[] = [
     bullets: [
       "Built and maintained enterprise web and mobile apps for shipping, warehouse and e-commerce with Angular, React, Flutter, TypeScript and PHP.",
       "Designed scalable architecture on REST APIs; improved performance via state management, change detection and component design.",
-      "Introduced unit and E2E testing (Jasmine, Karma, Cypress) and regular code reviews — fewer bugs, calmer releases.",
+      "Introduced unit and E2E testing (Jasmine, Karma, Cypress) and regular code reviews - fewer bugs, calmer releases.",
       "Mentored junior developers.",
     ],
     stack: ["Angular", "Nodejs" ,"React", "NgRx", "RxJS", "PHP", "PostgreSQL", "Cypress", "Flutter"],

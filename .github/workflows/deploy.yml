@@ -43,7 +43,7 @@ jobs:
       - name: Build (static export)
         run: npm run build
         env:
-          # "/me" for https://hayat12.github.io/me/ — empty for a user site or custom domain.
+          # "/me" for https://hayat12.github.io/me/ - empty for a user site or custom domain.
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
           # Optional repository *variables* (Settings → Secrets and variables → Actions → Variables)

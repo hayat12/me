@@ -19,7 +19,7 @@ export function TerminalClip({ lines }: { lines: string[] }) {
     <figure className="overflow-hidden rounded-xl border border-white/10 bg-black/60">
       <figcaption className="flex items-center gap-2 border-b border-white/10 px-4 py-2">
         <span className="size-3 rounded-full bg-red-400/80" /><span className="size-3 rounded-full bg-yellow-300/80" /><span className="size-3 rounded-full bg-brand" />
-        <span className="ml-2 font-mono text-xs text-fg-subtle">terminal — quick start</span>
+        <span className="ml-2 font-mono text-xs text-fg-subtle">terminal - quick start</span>
         <button onClick={() => setRun((r) => r + 1)} className="ml-auto font-mono text-xs text-brand hover:underline">↻ replay</button>
       </figcaption>
       <pre className="min-h-32 overflow-x-auto p-4 font-mono text-sm leading-relaxed text-brand-strong" aria-label={lines.join(" then ")}>

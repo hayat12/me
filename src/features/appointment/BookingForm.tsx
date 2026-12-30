@@ -44,7 +44,7 @@ export function BookingForm() {
     if (!parsed.success) return setError(parsed.error.issues[0]?.message ?? "Please check the form.");
     setBusy(true);
     const appt = createAppointment(parsed.data);
-    if (!appt) { setBusy(false); setTime(""); return setError("That time was just taken — please pick another."); }
+    if (!appt) { setBusy(false); setTime(""); return setError("That time was just taken - please pick another."); }
     const delivery = await deliverBooking(appt);
     setBusy(false);
     setDone({ appt, delivery });
@@ -56,10 +56,10 @@ export function BookingForm() {
     return (
       <div className="rounded-card border border-brand bg-brand-soft p-8 text-center shadow-glow" role="status">
         <p className="code-tag">&lt;{delivery === "sent" ? "request-sent" : "one-more-step"}/&gt;</p>
-        <h2 className="mt-2 text-2xl font-bold">{delivery === "sent" ? "Request sent 🎉" : "Almost there — send the email"}</h2>
+        <h2 className="mt-2 text-2xl font-bold">{delivery === "sent" ? "Request sent 🎉" : "Almost there - send the email"}</h2>
         <p className="mt-2 text-fg-muted">
           {appt.date} at {appt.time} Berlin time <span className="text-fg-subtle">({localTime(appt.date, appt.time)} for you)</span>.
-          {delivery === "sent" ? " I'll confirm by email." : " Your mail app should have opened with the request pre-filled — hit send and I'll confirm."}
+          {delivery === "sent" ? " I'll confirm by email." : " Your mail app should have opened with the request pre-filled - hit send and I'll confirm."}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-4">
           {delivery === "email" && <Button href={mailtoUrl(appt)}>Open email again</Button>}
@@ -79,9 +79,9 @@ export function BookingForm() {
 
       {date && (
         <div>
-          <p className="mb-2 text-sm font-semibold">2 · Pick a time <span className="font-normal text-fg-subtle">(30 min · Europe/Berlin — your local time shown on selection)</span></p>
+          <p className="mb-2 text-sm font-semibold">2 · Pick a time <span className="font-normal text-fg-subtle">(30 min · Europe/Berlin - your local time shown on selection)</span></p>
           {slots.length === 0 ? (
-            <p className="text-sm text-fg-muted">No times on this day — try another weekday.</p>
+            <p className="text-sm text-fg-muted">No times on this day - try another weekday.</p>
           ) : (
             <div className="grid grid-cols-3 gap-2 sm:grid-cols-4" role="radiogroup" aria-label="Available times">
               {slots.map((s) => (
@@ -108,7 +108,7 @@ export function BookingForm() {
 
       {error && <p role="alert" className="text-sm text-danger">{error}</p>}
       <Button type="submit" disabled={!date || !time || busy}>{busy ? "Sending…" : "Request this time"}</Button>
-      <p className="text-xs text-fg-subtle">Times are requests — I confirm each one by email. Availability shown is Mon–Fri 10:00–18:00 Berlin.</p>
+      <p className="text-xs text-fg-subtle">Times are requests - I confirm each one by email. Availability shown is Mon–Fri 10:00–18:00 Berlin.</p>
     </form>
   );
 }

@@ -1,6 +1,6 @@
 import type { Project } from "@/types";
 
-/** Generated cover art — replace with real screenshots by adding /public/images/projects/<slug>.png (see README). */
+/** Generated cover art - replace with real screenshots by adding /public/images/projects/<slug>.png (see README). */
 export function ProjectCover({ project, className = "" }: { project: Project; className?: string }) {
   const { hue, glyph } = project;
   return (

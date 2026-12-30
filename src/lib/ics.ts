@@ -10,8 +10,8 @@ export function buildIcs(a: Appointment): string {
   return [
     "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Hayat Portfolio//Booking//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
     `UID:${a.id}@hayat-portfolio`, `DTSTAMP:${fmt(Date.now())}`, `DTSTART:${fmt(start)}`, `DTEND:${fmt(end)}`,
-    `SUMMARY:${esc(`Meeting with Hayatullah — ${a.topic}`)}`,
-    `DESCRIPTION:${esc(`${a.message || "Intro call"}\nStatus: requested — awaiting confirmation by email.`)}`,
+    `SUMMARY:${esc(`Meeting with Hayatullah - ${a.topic}`)}`,
+    `DESCRIPTION:${esc(`${a.message || "Intro call"}\nStatus: requested - awaiting confirmation by email.`)}`,
     "STATUS:TENTATIVE", "END:VEVENT", "END:VCALENDAR", "",
   ].join("\r\n");
 }

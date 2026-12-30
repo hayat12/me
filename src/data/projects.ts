@@ -8,7 +8,7 @@ export const projects: Project[] = [
     category: "AI recruiting platform",
     period: "2026 – Present",
     summary:
-      "Staffery's AI platform for optimised, automatically generated job advertisements — part of a suite with Autopilot (24/7 campaign management) and Meet2Hire (smart candidate scheduling).",
+      "Staffery's AI platform for optimised, automatically generated job advertisements - part of a suite with Autopilot (24/7 campaign management) and Meet2Hire (smart candidate scheduling).",
     features: [
       "Customer portal to manage job ads and their statistics",
       "AI-optimised, auto-generated job advertisements",
@@ -29,7 +29,7 @@ export const projects: Project[] = [
     category: "Program management",
     period: "Oct – Dec 2025",
     summary:
-      "All-in-one platform that simplifies after-school program management — scheduling, enrolment and payments for sports, clubs and classes, for both organisers and parents.",
+      "All-in-one platform that simplifies after-school program management - scheduling, enrolment and payments for sports, clubs and classes, for both organisers and parents.",
     features: [
       "Program scheduling and capacity management",
       "Parent enrolment and online payments",
@@ -81,7 +81,7 @@ export const projects: Project[] = [
   },
   {
     slug: "nearu",
-    name: "NearU — Client App & Admin",
+    name: "NearU - Client App & Admin",
     company: "Freight Mark Express",
     category: "Mobile + admin panel",
     period: "2020 – 2026",
@@ -121,7 +121,7 @@ export const projects: Project[] = [
     category: "Corporate website",
     period: "2020 – 2026",
     summary:
-      "Dynamic corporate hub for sales, marketing and service — customer interactions, order processing and service management.",
+      "Dynamic corporate hub for sales, marketing and service - customer interactions, order processing and service management.",
     features: ["Marketing and service pages", "Order processing flow", "Customer interaction tools"],
     stack: ["PHP", "JavaScript", "jQuery", "MySQL"],
     role: "Senior Frontend Developer",

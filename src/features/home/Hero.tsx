@@ -19,7 +19,7 @@ export function Hero() {
         <div className="mt-10">
           <CodeTag>&lt;p&gt;</CodeTag>
           <p className="max-w-2xl py-2 pl-6 text-base text-fg md:text-lg">
-            {profile.tagline} Scroll down to see my work — or book a meeting and let&apos;s talk.
+            {profile.tagline} Scroll down to see my work - or book a meeting and let&apos;s talk.
           </p>
           <CodeTag>&lt;/p&gt;</CodeTag>
         </div>

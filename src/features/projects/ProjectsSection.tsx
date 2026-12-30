@@ -7,7 +7,7 @@ import { ProjectCover } from "./ProjectCover";
 export function ProjectsSection() {
   return (
     <section id="projects" className="px-6 py-24 md:px-28">
-      <SectionHeading tag="projects" title="Featured projects" lead="Products I've built across recruiting-tech, logistics, e-commerce and education — open one for the full feature breakdown." />
+      <SectionHeading tag="projects" title="Featured projects" lead="Products I've built across recruiting-tech, logistics, e-commerce and education - open one for the full feature breakdown." />
       <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3 md:pr-20">
         {projects.map((p) => (
           <Link key={p.slug} href={`/projects/${p.slug}`} className="block">

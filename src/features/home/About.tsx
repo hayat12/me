@@ -23,7 +23,7 @@ export function About() {
       </ol>
       <div className="mt-8 grid gap-8 text-sm text-fg-muted md:grid-cols-3">
         <div><p className="code-tag mb-2">&lt;education&gt;</p>{profile.education.degree}<br />{profile.education.school}<br />{profile.education.years}</div>
-        <div><p className="code-tag mb-2">&lt;languages&gt;</p>{profile.languages.map((l) => <div key={l.name}>{l.name} — {l.level}</div>)}</div>
+        <div><p className="code-tag mb-2">&lt;languages&gt;</p>{profile.languages.map((l) => <div key={l.name}>{l.name} - {l.level}</div>)}</div>
         <div><p className="code-tag mb-2">&lt;courses&gt;</p>{profile.courses.map((c) => <div key={c}>{c}</div>)}</div>
       </div>
     </section>
