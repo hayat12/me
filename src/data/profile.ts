@@ -1,4 +1,5 @@
 export const profile = {
+  shortName: "Hayat",
   name: "Hayatullah Rahnamoon",
   short: "Hayat",
   title: "Full-Stack Developer",
@@ -19,11 +20,20 @@ export const profile = {
     { name: "Persian", level: "Native" },
     { name: "German", level: "B1" },
   ],
-  education: { degree: "B.Sc. Computer Science", school: "Universiti Sains Islam Malaysia (Nilai)", years: "2013 – 2017" },
-  courses: ["Flutter complete course", "SOLID principles", "AWS", "UI design patterns"],
+  education: {
+    degree: "B.Sc. Computer Science",
+    school: "Universiti Sains Islam Malaysia (Nilai)",
+    years: "2013 – 2017",
+  },
+  courses: [
+    "SOLID principles",
+    "UI design patterns",
+    "AWS",
+    "Flutter complete course",
+  ],
   stats: [
     { value: "8", label: "Years experience" },
-    { value: "6", label: "Companies & teams" },
+    { value: "4", label: "Companies & teams" },
     { value: "10+", label: "Products shipped" },
   ],
 };

@@ -10,7 +10,7 @@ export function Hero() {
         <div className="my-3 pl-6 md:pl-12">
           <CodeTag>&lt;span&gt;</CodeTag>
           <div className="my-4 pl-6 md:pl-14">
-            <TypedHeading lines={[`Hey I'm ${profile.name},`, profile.title]} />
+            <TypedHeading lines={[`Hey I'm ${profile.shortName},`, profile.title]} />
           </div>
           <CodeTag>&lt;/span&gt;</CodeTag>
         </div>
