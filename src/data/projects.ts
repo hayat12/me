@@ -16,7 +16,14 @@ export const projects: Project[] = [
       "Company branding website in the same Nx monorepo",
       "Claude MCP automation for Figma-to-code and monorepo tasks",
     ],
-    stack: ["Next.js", "TypeScript", "Zustand", "Nx", "Tailwind CSS", "Claude MCP"],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Zustand",
+      "Nx",
+      "Tailwind CSS",
+      "Claude MCP",
+    ],
     role: "Senior Software Developer",
     glyph: "J+",
     hue: 145,
@@ -58,7 +65,16 @@ export const projects: Project[] = [
       "NgRx store with RxJS effects",
       "Unit + E2E coverage (Jasmine, Karma, Cypress)",
     ],
-    stack: ["Angular", "NgRx", "RxJS", "PHP", "MySQL", "Cypress"],
+    stack: [
+      "Angular",
+      "NgRx",
+      "RxJS",
+      "PHP",
+      "MySQL",
+      "Cypress",
+      "Nodejs",
+      "PostgreSQL",
+    ],
     role: "Senior Frontend Developer",
     glyph: "EMS",
     hue: 210,
@@ -72,8 +88,21 @@ export const projects: Project[] = [
     period: "2020 – 2026",
     summary:
       "Customer-facing B2B portal where businesses manage shipping, payments and reporting seamlessly.",
-    features: ["Shipment booking and tracking", "Payment management", "Self-serve reporting", "Responsive dashboard"],
-    stack: ["Angular", "TypeScript", "NgRx", "RxJS", "REST"],
+    features: [
+      "Shipment booking and tracking",
+      "Payment management",
+      "Self-serve reporting",
+      "Responsive dashboard",
+    ],
+    stack: [
+      "Angular",
+      "TypeScript",
+      "Nodejs",
+      "PostgreSQL",
+      "NgRx",
+      "RxJS",
+      "REST",
+    ],
     role: "Senior Frontend Developer",
     glyph: "CIT",
     hue: 190,
@@ -97,7 +126,12 @@ export const projects: Project[] = [
     role: "Senior Frontend Developer",
     glyph: "NU",
     hue: 330,
-    links: [{ label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.fmx.nearu" }],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.fmx.nearu",
+      },
+    ],
   },
   {
     slug: "jpnbuy",
@@ -107,12 +141,23 @@ export const projects: Project[] = [
     period: "2020 – 2026",
     summary:
       "Integrated supply-chain service providing auctions, purchasing and transport from Japan's Yahoo Auctions to Malaysia, delivered as a Flutter app.",
-    features: ["Auction browsing and bidding flow", "Order and shipment tracking", "Payment integration", "Real-time updates via SignalR", "Firebase services"],
+    features: [
+      "Auction browsing and bidding flow",
+      "Order and shipment tracking",
+      "Payment integration",
+      "Real-time updates via SignalR",
+      "Firebase services",
+    ],
     stack: ["Flutter", "Dart", "Firebase", "SignalR", "REST"],
     role: "Senior Frontend Developer",
     glyph: "JB",
     hue: 0,
-    links: [{ label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.jpnbuy&hl=en" }],
+    links: [
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.jpnbuy&hl=en",
+      },
+    ],
   },
   {
     slug: "fmx-website",
@@ -122,7 +167,11 @@ export const projects: Project[] = [
     period: "2020 – 2026",
     summary:
       "Dynamic corporate hub for sales, marketing and service - customer interactions, order processing and service management.",
-    features: ["Marketing and service pages", "Order processing flow", "Customer interaction tools"],
+    features: [
+      "Marketing and service pages",
+      "Order processing flow",
+      "Customer interaction tools",
+    ],
     stack: ["PHP", "JavaScript", "jQuery", "MySQL"],
     role: "Senior Frontend Developer",
     glyph: "FMX",
@@ -131,4 +180,5 @@ export const projects: Project[] = [
   },
 ];
 
-export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
+export const getProject = (slug: string) =>
+  projects.find((p) => p.slug === slug);
